@@ -1,0 +1,5 @@
+#!/bin/sh
+# Cypher core-structure gate — blocks commits that touch lib/ without the passphrase.
+# Installed as .git/hooks/pre-commit. Logic lives in scripts/core_gate.py.
+root="$(git rev-parse --show-toplevel 2>/dev/null || pwd)"
+exec python3 "$root/scripts/core_gate.py" --pre-commit

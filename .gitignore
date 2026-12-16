@@ -1,0 +1,15 @@
+# Client run state + outputs are per-client ephemera; keep them out of git.
+runs/
+output/
+
+# QA dry-run fixture — synthetic data, never treated as live client state.
+_qa_fixture/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# local tool logins, never commit
+.tool-session
+*.env
