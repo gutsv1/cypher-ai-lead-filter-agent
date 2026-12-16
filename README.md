@@ -41,9 +41,11 @@ flowchart LR
 
 ## Try it
 
-Requires Python 3.10+ and pytest.
+Requires Python 3.10+.
 
 ```bash
+git clone https://github.com/gutsv1/cypher-ai-lead-filter-agent && cd cypher-ai-lead-filter-agent
+pip install -r requirements.txt
 python3 -m pytest -q          # 51 tests, including adversarial cases
 python3 scripts/dry_run.py    # full loop on a fictional dental-clinic ICP: build, cap check, split, page links, scorecard, fix table
 ```
